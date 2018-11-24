@@ -14,14 +14,13 @@
 
 ## Grupos de Airsoft
 
-### Minas Gerais
+* ### Minas Gerais
 
-### Paraná
+* ### Paraná
 
+* ### Rio Grande do Sul
 
-### Rio Grande do Sul
-
-### Santa Catarina
+* ### Santa Catarina
 
 ### São Paulo
 
