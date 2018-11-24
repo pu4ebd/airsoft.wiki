@@ -12,4 +12,19 @@
 * Wikipedia - [en](https://en.wikipedia.org/wiki/Airsoft)
 * Wikipedia - [pt](https://pt.wikipedia.org/wiki/Airsoft)
 
+## Grupos de Airsoft
+
+### Minas Gerais
+
+### Paraná
+
+
+### Rio Grande do Sul
+
+### Santa Catarina
+
+### São Paulo
+
+
+
 
