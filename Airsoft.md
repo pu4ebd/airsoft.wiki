@@ -10,6 +10,6 @@
 
 ## Airsoft - Links
 * Wikipedia - [en](https://en.wikipedia.org/wiki/Airsoft)
-* Wikipedia - [[pt]](https://pt.wikipedia.org/wiki/Airsoft)
+* Wikipedia - [pt](https://pt.wikipedia.org/wiki/Airsoft)
 
 
