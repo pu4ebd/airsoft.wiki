@@ -16,13 +16,15 @@
 
 * ### Minas Gerais
 
+* ### Pará
+
 * ### Paraná
 
 * ### Rio Grande do Sul
 
 * ### Santa Catarina
 
-### São Paulo
+* ### São Paulo
 
 
 
